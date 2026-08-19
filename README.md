@@ -1,2 +1,44 @@
-# juliocezarminhaprimeirapaginawebguiadohardware
-Aprenda a montar o seu PC do zero sem complicação. No nosso site, você encontra guias práticos sobre hardware, dicas para escolher as melhores peças, análises de componentes e tudo o que precisa para dominar o mundo da tecnologia e criar o setup dos seus sonhos.
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog</title>
+<style>
+    header {
+background-color: blue;
+color: #FFFFFF;
+text-align: center;
+max-width: 800px;
+margin: 0 auto;
+padding: 16px;
+border: 5px solid #cf1010;
+}
+main {
+background-color: #FFFFFF;
+color: #183C63;
+max-width: 800px;
+margin: 0 auto;
+padding: 16px;
+}
+img{
+    width: 80px;
+    height: 80px;
+}
+ </style>
+</head>
+<body>
+    <header>
+
+<h1>Meu blog tech</h1>
+<p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+<header>
+<main>
+    <img src="imagem-blog.png" alt="">
+<h2>Meu primeiro post</h2>
+<p>Por: Julio Cezar de Oliveira Alves</p>
+<p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+<main>
+</body>
+</html>
